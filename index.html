@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueTime: Movie Tickets</title>
+<meta name="claude:search" content="BlueTime is a demo movie ticket booking website with a minimal design. You browse three films, pick a date, theatre, showtime and seats, then confirm and get a mock ticket. No real booking or payment happens.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="top"><div class="wrap">
+    <a class="logo" href="#movies">Blue<span>Time</span></a>
+    <div class="search"><input id="q" type="search" placeholder="Search movies, genres, languages" aria-label="Search movies" autocomplete="off"></div>
+    <nav aria-label="Main"><a href="#movies">Movies</a><a href="#showtimes">Showtimes</a><a href="#summary">Booking Summary</a></nav>
+  </div></div>
+  <div class="sub"><div class="wrap" id="filters"></div></div>
+</header>
+
+<main style="flex:1">
+<section id="v-movies" class="wrap">
+  <div class="hero">
+    <h1>Pick a film.<br>Take a seat.</h1>
+    <p>Demo booking, no payment taken.</p>
+    <button class="btn" data-book="athi">Book Athimanoharam</button>
+  </div>
+  <h2>Movies</h2>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</section>
+
+<section id="v-showtimes" class="wrap" hidden></section>
+
+<section id="v-summary" class="wrap" hidden></section>
+</main>
+
+<footer><div class="wrap"><b>BlueTime</b><br>Demo website. Theatres, prices and seat availability are made up, and no real tickets are sold.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
